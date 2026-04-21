@@ -90,7 +90,7 @@ const typebot = new Typebot({
 ## 🔗 Links
 
 - **Site:** [rodrigo.run](https://rodrigo.run)
-- **Email:** contato@rodrigoalves.dev
+- **Email:** hello@singulai.site
 - **GitHub:** [frodrigoalves](https://github.com/frodrigoalves)
 
 ## ⚙️ Tecnologias
